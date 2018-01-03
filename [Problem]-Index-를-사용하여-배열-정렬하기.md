@@ -6,19 +6,25 @@
 > * 1. 나이 범위의 배열을 생성 
 sample> int[] cntArr = new int[100] // 0~100 살까지 범위를 둔 것임
 > * 2. sorting 할 배열을 search 해서 나이배열에 index를 count 시킴
-sample> sorting arr: arr age arr: cntArr
+> * sample> sorting arr: arr age arr: cntArr
+
 <pre><code>
 private static void ageSort(int[] arr) {
    for(int p:arr)
       cntArr[p]++;
 }
 </code></pre>
+
 > * 3. 나이배열(cntArr) 을 search 해서 작은 값을 sorting 배열(arr)에 처음부터 넣음
+
 <pre><code>
 int index = 0;
-for(int i=0; i<cntArr.length;i++){ // 나이배열을 (cntArr) searching
-   for(int k=0; k<cntArr[i]; k++){ // 나이배열에 index 에 없는 경우 바로 상위 loop 로 이동 아니면 sorting 배열에 값 저장
-       arr[index] = i; // i: index 순서 그 자체가 나이이다
+for(int i=0; i<cntArr.length;i++){ 
+// 나이배열을 (cntArr) searching
+   for(int k=0; k<cntArr[i]; k++){ 
+// 나이배열에 index 에 없는 경우 바로 상위 loop 로 이동 아니면 sorting 배열에 값 저장
+       arr[index] = i; 
+// i: index 순서 그 자체가 나이이다
        index++;
   }
 }
