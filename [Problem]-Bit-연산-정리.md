@@ -27,3 +27,21 @@ private static boolean isPowerOf2(int n) {
        return (n & (n-1) == 0;
 }
 </code></pre>
+
+3. bit 수 check 하기
+- 두 수에 대한 bit 수의 차이를 구할 때 필요
+- 두수의 차이를 구할 때 는 ^ (exclusive or) 이용 diff 를 찾은 후
+- 차이가 나는 bit수를 count 함
+
+<pre><code>
+       
+        int diff = a ^ b; // bit 차이 구함
+        int count = 0;
+
+        while (diff != 0) {
+            diff = diff & (diff-1); 
+            count++;
+        }
+
+        return count;
+</code><pre>
