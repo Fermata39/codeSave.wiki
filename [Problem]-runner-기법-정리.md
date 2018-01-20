@@ -8,4 +8,4 @@
 
 3. 짝수 일때
 
-https://github.com/Fermata39/doc/blob/master/img/%EC%A7%9D%EC%88%98%EC%9D%BC%EB%95%8C%20runner.png
+![](https://github.com/Fermata39/doc/blob/master/img/%EC%A7%9D%EC%88%98%EC%9D%BC%EB%95%8C%20runner.png)
