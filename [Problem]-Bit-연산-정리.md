@@ -1,5 +1,8 @@
 1. mask 사용방법
 - 특정 bit 에 대한 확인이 필요한 경우 사용하면 유용한 방법
+- mask 구하는 방법
+1 을 n번째 만큼 shift 수행 함
+특정 bit 에 대해서만 1이 setting 되게 됨
 - 사용방법
 <pre><code>
 private static void isPowerOf2(int n) {
@@ -9,6 +12,16 @@ private static void isPowerOf2(int n) {
         System.out.println("n: " + n);
 }
 </code></pre>
+
+- get()
+mask 와 특정 수와 & 연산이 1이면 true, 아니면 false 를 return
+
+- set()
+mask 와 특정 수와 | 연산을 수행하면 해당 bit 에 1이 setting 됨
+
+- Clear
+mask 생성시 ~를 통해 특정 bit 말고 다 1로 setting
+그 다음 mask 와 특정 수 를 & 시키면 clear 됨
 
 2. 2의 배수 check
 - 2의 배수는 보통 
