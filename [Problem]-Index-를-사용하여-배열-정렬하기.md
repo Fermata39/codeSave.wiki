@@ -19,12 +19,9 @@ private static void ageSort(int[] arr) {
 
 <pre><code>
 int index = 0;
-for(int i=0; i<cntArr.length;i++){ 
-// 나이배열을 (cntArr) searching
-   for(int k=0; k<cntArr[i]; k++){ 
-// 나이배열에 index 에 없는 경우 바로 상위 loop 로 이동 아니면 sorting 배열에 값 저장
-       arr[index] = i; 
-// i: index 순서 그 자체가 나이이다
+for(int i=0; i<cntArr.length;i++){ // 나이배열을 (cntArr) searching
+   for(int k=0; k<cntArr[i]; k++){ // 나이배열에 index 에 없는 경우 바로 상위 loop 로 이동 아니면 sorting 배열에 값 저장
+       arr[index] = i; // i: index 순서 그 자체가 나이이다
        index++;
   }
 }
