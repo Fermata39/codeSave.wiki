@@ -22,6 +22,6 @@
         }
 
     }
-</code><pre>
+</code></pre>
 
-target 값을 찾지 못할 경우 mid 의 index를 이동시켜 값을 찾게 됨
+- target 값을 찾지 못할 경우 mid 의 index를 이동시켜 값을 찾게 됨
