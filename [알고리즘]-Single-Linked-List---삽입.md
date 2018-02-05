@@ -13,4 +13,4 @@ head = node; // head 는 다시 새로운 노드를 지정받게 됨
 
 3. flow
 
-![](https://github.com/Fermata39/doc/blob/master/img/linkedlist_Add.png)
+![](https://github.com/Fermata39/doc/blob/master/img/linkedlist_Add_2.png)
