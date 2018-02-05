@@ -10,7 +10,7 @@ Tiger - Pigeon - Duck           CanFly - NoFly
 
 3. code
 
-1. main
+> 1) main
 <pre><code>
  public static void main(String[] args) {
 
@@ -40,7 +40,7 @@ Tiger - Pigeon - Duck           CanFly - NoFly
 
 </code></pre>
 
-2. tiger
+> 2) tiger
 <pre><code>
 public class Tiger extends Animal {
 
@@ -61,7 +61,7 @@ public class Tiger extends Animal {
 }
 </code></pre>
 
-3. pigeon
+> 3) pigeon
 <pre><code>
 public class Pigeon extends Animal {
 
@@ -97,7 +97,7 @@ public class Pigeon extends Animal {
 }
 </code></pre>
 
-4. Duck
+> 4) Duck
 <pre><code>
 public class Duck extends Animal{
 
@@ -133,7 +133,7 @@ public class Duck extends Animal{
 }
 </code></pre>
 
-5. Fly(interface)
+> 5) Fly(interface)
 
 <pre><code>
 public interface Fly {
@@ -141,7 +141,7 @@ public interface Fly {
 }
 </code></pre>
 
-6. CanFly
+> 6) CanFly
 <pre><code>
 public class CanFly implements Fly {
 
@@ -152,7 +152,7 @@ public class CanFly implements Fly {
 }
 </code></pre>
 
-7. NoFly
+> 7) NoFly
 <pre><code>
 public class NoFly implements Fly {
 
