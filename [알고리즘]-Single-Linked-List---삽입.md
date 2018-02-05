@@ -7,6 +7,10 @@ why?
 2. 구현
 <pre><code>
 Node node = new Node(3);
-node.next = head;
-head = node;
+node.next = head; // head 가 이전에 가리키고 있던 node 를 new 노드의 다음 노드로 지정
+head = node; // head 는 다시 새로운 노드를 지정받게 됨
 </code></pre>
+
+3. flow
+
+![](https://github.com/Fermata39/doc/blob/master/img/linkedlist_Add.png)
