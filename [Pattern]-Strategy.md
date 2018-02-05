@@ -1,12 +1,11 @@
-1. 정의: 상속될 기능이 만약 변경이 자주되는 것이라면 
+1. 정의: 
+상속될 기능이 만약 변경이 자주되는 것이라면 
 변경되는 기능을 추상화 시키고(interface) 이를 구성하는 구현 class 를 따로 두어 
 유연하게 적용 시키며 중복 코드를 없애는 패턴
 
 2. 구현 사항
-        Animal          --->    Fly (interface) 
-          |                            |
-Tiger - Pigeon - Duck           CanFly - NoFly
-        fly()    fly()
+
+![](https://github.com/Fermata39/doc/blob/master/img/strategy%20pattern.png)
 
 3. code
 
