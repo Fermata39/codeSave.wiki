@@ -5,6 +5,10 @@
 
 2. 구현 사항
 
+- Fly (날다) 의 기능은 나는 새(pigeon) 못 나는 새(duck) 이렇게 구분 될 수 있다
+이와 같은 구현 부분은 새라는 category 에서는 대상에 따라 변경될 수 있기 때문에
+Fly 라는 기능을 추상화 시키고 그에 대한 구현클래스를 분리해 둠(CanFly , NoFly)
+
 ![](https://github.com/Fermata39/doc/blob/master/img/strategy%20pattern.png)
 
 3. code
